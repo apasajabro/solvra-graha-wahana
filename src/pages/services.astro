@@ -1,7 +1,8 @@
 ---
+import { sitePath } from '../lib/site-path';
 import Site from '../layouts/Site.astro';
 
 ---
 <Site title="Services">
-<article class="article"><h1>Services</h1><h2>Android software development</h2><p>Turn field and small-team workflows into Android forms, checklists and reports. Verify how records are saved and retrieved. Start by defining what your team needs to record and review.</p><h2>Android game publishing</h2><p>Verify game builds on representative phones and prepare the documentation and assets needed for release. Use the project stages to assign review and release responsibilities.</p><a class="button" href="/process/">See the project process</a></article>
+<article class="article"><h1>Services</h1><h2>Android software development</h2><p>Turn field and small-team workflows into Android forms, checklists and reports. Verify how records are saved and retrieved. Start by defining what your team needs to record and review.</p><h2>Android game publishing</h2><p>Verify game builds on representative phones and prepare the documentation and assets needed for release. Use the project stages to assign review and release responsibilities.</p><a class="button" href={sitePath('/process/')}>See the project process</a></article>
 </Site>

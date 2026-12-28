@@ -1,0 +1,24 @@
+{
+  "name": "Solvra Graha Wahana",
+  "theme": "solvra",
+  "menu": "Menu",
+  "description": "Custom Android software and game publishing for projects that need a clear path from requirements to release.",
+  "navigation": [
+    {
+      "label": "Services",
+      "href": "/services/"
+    },
+    {
+      "label": "Process",
+      "href": "/process/"
+    },
+    {
+      "label": "Company",
+      "href": "/company/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ]
+}
